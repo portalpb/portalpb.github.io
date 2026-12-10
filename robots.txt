@@ -1,3 +1,3 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
-Sitemap: https://mrbug0x41.github.io/portalpb/sitemap.xml
+Sitemap: https://portalpb.github.io/sitemap.xml
