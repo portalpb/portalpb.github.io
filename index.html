@@ -47,7 +47,10 @@ h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.12;margin:.4rem 0}h2{font-si
 .source{font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:.7rem}
 .share{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;font-family:Arial,sans-serif;margin:1.2rem 0}
 .share a,.share button,button,.btn{border:1px solid var(--red);background:var(--red);color:#fff;border-radius:999px;padding:.45rem .85rem;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;cursor:pointer}
-.share a{background:#fff;color:var(--red)}button:hover,.btn:hover{filter:brightness(1.08)}
+.share a[data-share="whatsapp"]{background:#25d366;border-color:#25d366;color:#fff}
+.share a[data-share="facebook"]{background:#1877f2;border-color:#1877f2;color:#fff}
+.share a[data-share="x"]{background:#000;border-color:#000;color:#fff}
+.share a[data-share="telegram"]{background:#229ed9;border-color:#229ed9;color:#fff}button:hover,.btn:hover{filter:brightness(1.08)}
 label{display:block;font-family:Arial,sans-serif;font-weight:700;margin:.7rem 0}input,textarea{width:100%;padding:.65rem;border:1px solid #bbb;border-radius:9px;font:inherit;margin-top:.3rem}
 .comment{border-top:1px solid var(--line);padding:.65rem 0}.comment b{font-family:Arial,sans-serif}
 .adslot{border:1px dashed #c9c2bb;border-radius:12px;color:#8a8178;text-align:center;padding:1.1rem;font-family:Arial,sans-serif;margin:1.2rem 0;background:#fff}
